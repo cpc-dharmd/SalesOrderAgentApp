@@ -1,0 +1,23 @@
+{
+  "generationParameters": {
+    "generationDate": "Tue Aug 11 2026 09:12:58 GMT+0000 (Coordinated Universal Time)",
+    "generatorPlatform": "SAP Business Application Studio",
+    "serviceType": "Local CAP",
+    "metadataFilename": "",
+    "serviceUrl": "http://localhost:4004/odata/v4/sales-order-agent/",
+    "appName": "salesorderagentui",
+    "appTitle": "Sales Order Agent",
+    "appDescription": "AI powered Sales Order Agent for SAP S/4HANA",
+    "appNamespace": "com.cpchem.salesorderagent",
+    "ui5Theme": "sap_horizon",
+    "ui5Version": "1.151.0",
+    "enableEslint": true,
+    "enableTypeScript": true,
+    "showMockDataInfo": false,
+    "generatorVersion": "1.30.0",
+    "template": "Basic V4",
+    "generatorName": "SAP Fiori Application Generator",
+    "entityRelatedConfig": [],
+    "launchText": "To launch the generated app, start your CAP project:  and navigate to the following location in your browser:\n\nhttp://localhost:4004/com.cpchem.salesorderagent.salesorderagentui/index.html"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "name": "SalesOrderAgent_New",
+  "version": "1.0.0",
+  "dependencies": {
+    "@cap-js/hana": "^2",
+    "@sap-ai-sdk/foundation-models": "^2.14.0",
+    "@sap-ai-sdk/langchain": "^2.14.0",
+    "@sap-cloud-sdk/connectivity": "^4.8.0",
+    "@sap-cloud-sdk/http-client": "^4.8.0",
+    "@sap/cds": "^9",
+    "@sap/xssec": "^4"
+  },
+  "devDependencies": {
+    "@cap-js/sqlite": "^2.4",
+    "@sap/cds-dk": "^9",
+    "cds-plugin-ui5": "^0.17.0",
+    "mbt": "^1.2.49",
+    "rimraf": "^5.0.5",
+    "tsx": "^4.23.12",
+    "typescript": "^6.0.3"
+  },
+  "scripts": {
+    "start": "cds-serve",
+    "watch-salesorderagentui": "cds watch --open com.cpchem.salesorderagent.salesorderagentui/index.html?sap-ui-xx-viewCache=false --livereload false",
+    "undeploy": "cf undeploy SalesOrderAgent_New --delete-services --delete-service-keys --delete-service-brokers",
+    "build": "rimraf resources mta_archives && mbt build --mtar archive",
+    "deploy": "cf deploy mta_archives/archive.mtar --retries 1"
+  },
+  "private": true,
+  "cds": {
+    "requires": {
+      "[production]": {
+        "auth": "xsuaa"
+      },
+      "connectivity": true,
+      "destinations": true,
+      "html5-repo": true
+    }
+  },
+  "workspaces": [
+    "app/*"
+  ]
+}

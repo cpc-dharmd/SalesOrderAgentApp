@@ -1,0 +1,34 @@
+<mvc:View
+    controllerName="com.cpchem.salesorderagent.salesorderagentui.controller.App"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+
+    <Page title="Sales Order Agent">
+
+        <content>
+
+            <VBox class="sapUiMediumMargin">
+
+                <Input
+                    id="questionInput"
+                    />
+
+                <Button
+                    text="Send"
+                    press=".onSend"
+                    class="sapUiSmallMarginTop" />
+
+                <TextArea
+                    id="responseArea"
+                    rows="15"
+                    cols="200"
+                    editable="false"
+                    class="sapUiSmallMarginTop" />
+
+            </VBox>
+
+        </content>
+
+    </Page>
+
+</mvc:View>
